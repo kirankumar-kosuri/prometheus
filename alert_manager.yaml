@@ -1,3 +1,4 @@
+
 global:
   # The smarthost and SMTP sender used for mail notifications.
   smtp_smarthost: smtp.gmail.com:587
